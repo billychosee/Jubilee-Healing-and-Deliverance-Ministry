@@ -37,7 +37,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="container footer-bottom">
-        <p>&copy; 2025 Jubilee_Healing. All rights reserved.</p>
+        <p>&copy; 2026 Jubilee_Healing. All rights reserved.</p>
       </div>
     </footer>
   );
