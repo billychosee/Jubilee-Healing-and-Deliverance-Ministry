@@ -3,8 +3,8 @@ export default function Banner() {
     <section className="container">
       <div className="banner">
         <img
-          src="/middle-section.png"
-          alt="Congregation worshipping"
+          src="/W__ Jesus 🤍.jpg"
+          alt="We and Jesus"
           width={1440}
           height={640}
           loading="eager"
