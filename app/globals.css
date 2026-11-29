@@ -83,6 +83,11 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .hero{
   background:linear-gradient(rgba(10,10,20,.55),rgba(10,10,20,.75)),url("/10 Healing Confessions for Every Day _ Kenneth Copeland Ministries.jpg") center/cover no-repeat;
   color:#fff;padding-block:100px;text-align:center}
+@media (max-width: 768px) {
+  .hero {
+    background-position: left center;
+  }
+}
 .hero-inner{max-width:820px;margin-inline:auto}
 .hero h1{color:#fff;font-size:clamp(2rem,4.4vw,3rem);margin-bottom:1.25rem}
 .hero p{color:#fff;margin-bottom:1rem}
