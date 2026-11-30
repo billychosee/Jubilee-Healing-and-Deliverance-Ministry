@@ -167,15 +167,16 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 
 .footer-container {
     display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
+    flex-direction: column;
+    align-items: center;
     margin-bottom: 40px;
-    flex-wrap: wrap;
     gap: 30px;
+    text-align: center;
 }
 
 .footer-left {
     display: flex;
+    flex-direction: column;
     align-items: center;
     gap: 20px;
 }
@@ -199,12 +200,14 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 
 .footer-links {
     display: flex;
+    justify-content: center;
     gap: 60px;
 }
 
 .footer-col {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 10px;
 }
 
@@ -221,7 +224,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .footer-right {
     display: flex;
     flex-direction: column;
-    align-items: flex-end;
+    align-items: center;
     gap: 20px;
 }
 
@@ -229,7 +232,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
     color: var(--white);
     margin: 0;
     font-size: 0.9rem;
-    text-align: right;
+    text-align: center;
     line-height: 1.5;
     opacity: 0.9;
 }
@@ -275,13 +278,7 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
     .journey-grid { grid-template-columns: 1fr }
     .cards { grid-template-columns: repeat(2, 1fr) }
     
-    .footer-container {
-        flex-direction: column;
-        align-items: flex-start;
-    }
     .footer-links { gap: 40px }
-    .footer-right { align-items: flex-start }
-    .footer-contact p { text-align: left }
 }
 
 @media (max-width: 560px) {
