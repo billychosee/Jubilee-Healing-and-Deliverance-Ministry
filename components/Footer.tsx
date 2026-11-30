@@ -6,10 +6,6 @@ export default function Footer() {
           <a href="#top" className="footer-logo" aria-label="Home">
             <img src="/JIM_lOGO.png" alt="Jubilee Healing and Deliverance Ministry logo" className="footer-logo-img" />
           </a>
-          <div className="footer-address">
-            <p>123 Church St. #23A</p>
-            <p>Dallas, Texas 44635</p>
-          </div>
         </div>
 
         <div className="footer-links">
