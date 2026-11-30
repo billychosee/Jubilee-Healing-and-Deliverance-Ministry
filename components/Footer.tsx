@@ -27,7 +27,6 @@ export default function Footer() {
         <div className="footer-right">
           <div className="footer-contact">
             <p>+1 (214) 636-4032</p>
-            <p>afmda@gmail.com</p>
           </div>
         </div>
       </div>
