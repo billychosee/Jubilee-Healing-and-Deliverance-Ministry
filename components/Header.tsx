@@ -5,6 +5,8 @@ import StaggeredMenu from "@/components/StaggeredMenu";
 const menuItems = [
   { label: "Home", ariaLabel: "Go to home page", link: "#top" },
   { label: "Our History", ariaLabel: "Learn about our history and foundation", link: "#history" },
+  { label: "Our Journey", ariaLabel: "Learn about our journey to the United States", link: "#journey" },
+  { label: "Our Vision", ariaLabel: "Learn about our vision and commitment", link: "#vision" },
   { label: "Contact Us", ariaLabel: "Get in touch", link: "#contact" }
 ];
 
